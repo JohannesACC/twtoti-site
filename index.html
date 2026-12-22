@@ -1,7 +1,33 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TwToTi – Local video workflow</title><link rel="icon" href="tw-to-ti-icon.png" type="image/png"><link rel="stylesheet" href="style.css"></head><body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TwToTi - Local video workflow</title>
+  <link rel="icon" href="tw-to-ti-icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 <header><div class="wrap"><a class="brand" href="./"><img src="tw-to-ti-icon.png" alt="">TwToTi</a><nav aria-label="Main navigation"><a href="./" aria-current="page">Overview</a><a href="terms/">Terms</a><a href="privacy/">Privacy</a><a href="contact/">Legal notice</a></nav></div></header>
-<main class="wrap"><section class="hero"><div><h1>Prepare videos.<br>Review before sharing.</h1><p>TwToTi is a local Windows video-processing project for preparing authorized Twitch clips for TikTok. The current prototype is being tested with TikTok's Content Posting API in its sandbox environment.</p><p><strong>Development status:</strong> Clip retrieval and local processing are being implemented and tested; TikTok draft upload is not yet verified.</p></div><img src="tw-to-ti-icon.png" alt="TwToTi icon showing a landscape video and portrait video"></section>
-<section><h2>The intended workflow</h2><div class="steps"><article><h3>Retrieve authorized clips</h3><p>Find clips and download media when permitted by the platform and the relevant rights holders.</p></article><article><h3>Prepare locally</h3><p>Use locally installed media-processing tools to convert video to a portrait format. Processing and temporary files remain on the device.</p></article><article><h3>Send a draft for review</h3><p>Connect a TikTok test account via OAuth, send a permitted video with explicit approval, and finish publication in TikTok if available.</p></article></div></section>
-<p class="notice">This site is informational only. The prototype is not publicly distributed. TwToTi is an independent project and is not affiliated with Twitch or TikTok.</p></main>
-<footer><div class="wrap"><span>TwToTi · Development project</span><span><a href="terms/">Terms of Service</a> · <a href="privacy/">Privacy Policy</a> | <a href="contact/">Legal notice</a></span></div></footer></body></html>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1>Prepare videos.<br>Review before sharing.</h1>
+      <p>TwToTi is a local Windows video-processing project for assembling and editing Twitch clips that the operator is permitted to use. It supports individual portrait videos and multi-clip rankings with custom titles, labels and multiple parts.</p>
+      <p><strong>Development status:</strong> The application can discover clips, download permitted files, render videos locally and transfer videos to an authorized TikTok test account's inbox as drafts. These steps have been tested. The TikTok integration is still in its sandbox; TwToTi does not publish posts directly.</p>
+    </div>
+    <img src="tw-to-ti-icon.png" alt="TwToTi icon showing a landscape video and portrait video">
+  </section>
+  <section>
+    <h2>How it works</h2>
+    <div class="steps">
+      <article><h3>Select permitted clips</h3><p>Discover Twitch clip metadata for configured channels. Confirm the necessary rights before downloading, editing or sharing any clip.</p></article>
+      <article><h3>Prepare locally</h3><p>Render a portrait video or an ordered compilation with titles, rankings and parts. The application stores the plan locally and retrieves missing media only when needed.</p></article>
+      <article><h3>Review a draft</h3><p>Authorize the TikTok test account through OAuth, choose a draft transfer and finish any permitted publication yourself in TikTok. Temporary renditions are removed after a confirmed transfer when possible.</p></article>
+    </div>
+  </section>
+  <p class="notice">This is an informational project website. The application is not offered as a public service or download. The sandbox is a development and integration-testing environment, not an approved production publishing service. TwToTi is independent and is not affiliated with Twitch or TikTok.</p>
+</main>
+<footer><div class="wrap"><span>TwToTi &middot; Development project</span><span><a href="terms/">Terms of Service</a> | <a href="privacy/">Privacy Policy</a> | <a href="contact/">Legal notice</a></span></div></footer>
+</body>
+</html>
